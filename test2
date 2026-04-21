@@ -1,0 +1,10 @@
+
+hello i am nitin reddy,
+ now i am trying to learn linux and shell scripting
+
+
+this is the file created using vi command that is visual editor , using this command we can create a file/open in editor and read/write
+for writing into the file we use i command and then enetr so that we can edit the file content directly  after writing we can save using :w that is write complete then we can use :q to quit the editing file   
+we can also use :wq to write and quit, if we use :wq! fircely writes and quits even the file is read only
+we can use :q! to quit the file without saving changes
+we should always use 'esc' to shift from editing and  and shifting the commands like inserting or quitting or write and quit 
